@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T16:08:48.902Z",
- "count": 71,
+ "updated": "2026-12-01T07:16:09.932Z",
+ "count": 61,
  "articles": [
+  {
+   "title": "De 1 Decembrie, Ziua Porților Deschise la ISU Teleorman",
+   "link": "https://ziarulteleormanul.ro/de-1-decembrie-ziua-portilor-deschise-la-isu-teleorman/",
+   "date": "2026-11-30T17:11:31.000Z",
+   "summary": "Cum arată o autospecială de intervenție în interior? Ce echipamente folosesc pompierii în misiunile de salvare? Ce înseamnă să fii pompier militar? “Vă invităm să descoperim împreună răspunsurile la aceste întrebări, chi",
+   "source": "Ziarul Teleormanul",
+   "image": ""
+  },
   {
    "title": "Oportunism politic pe timp de viscol. Deputatul Gabriel Florea, indicații de deszăpezire din confortul propriei vile.",
    "link": "https://totalimpact.ro/2026/11/oportunism-politic-pe-timp-de-viscol-deputatul-gabriel-florea-indicatii-de-deszapezire-din-confortul-propriei-vile/",
@@ -115,14 +123,6 @@
    "image": ""
   },
   {
-   "title": "Accident rutier grav în Gratia: 7 victime. A fost activat Planul Roșu de intervenție",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWpianBBRGdEQkdib29sTVE5LUt1djh4NGN0WE9HN1F2eUpFRUVjNTZYSEV4M3hDWFdSUk1wUG16Z1Y5Z2NZR29vN3UzOEthbFRNZFlPMi1Zc25SMWItNUoyN2JNdTFPUGpxVUtWc1p0NVJvOFh5b09rNGdjOWJDcnI5c2VFN29KN3EwWk9Ud2ZtRjAwQ1cwbVZyalRpOUVmTGo3Unk2Smk1MWk5QmtuQQ?oc=5",
-   "date": "2026-11-28T04:40:31.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWpianBBRGdEQkdib29sTVE5LUt1djh4NGN0WE9HN1F2eUpFRUVjNTZYSEV4M3hDWFdSUk1wUG16Z1Y5Z2NZR29vN3UzOEthbFRNZFlPMi1Zc25SMWItNUoyN2JNdTFPUGpxVUtWc1p0NVJvOFh5b09rNGdjOW",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
    "title": "26 de polițiști, avansați în grad în cadrul unei ședințe festive",
    "link": "https://ziarulteleormanul.ro/26-de-politisti-avansati-in-grad-in-cadrul-unei-sedinte-festive/",
    "date": "2026-11-27T17:38:49.000Z",
@@ -155,34 +155,10 @@
    "image": ""
   },
   {
-   "title": "„Doar pentru că nu se plânge, nu înseamnă că nu mai are nevoie de tine”",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjlkVGFpZkRTMDVseDQ1UEJucUtxUXh2d3VoenJ5LWJ0YzVvVnpiX2JNbkc5b3lyZ3lTZEp1cVBfVVloZFBIMlZMRHZyNXdMcGpuMUp1UFBuajJlZ1NXNUJGUlBjMU8wX2EzRjlWQWtvMEpRcEpHbnVjT1VfS25KZDd5RVpNX3c5d3R1TmY3WWx5cV85dV9KQ2tqSzBCdw?oc=5",
-   "date": "2026-11-27T17:11:53.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxORjlkVGFpZkRTMDVseDQ1UEJucUtxUXh2d3VoenJ5LWJ0YzVvVnpiX2JNbkc5b3lyZ3lTZEp1cVBfVVloZFBIMlZMRHZyNXdMcGpuMUp1UFBuajJlZ1NXNUJGUlBjMU8wX2EzRjlWQWtvMEpRcEpHbnVjT1VfS2",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
    "title": "Restricții de circulație pentru desfășurarea procesiunii religioase din Drăgănești Vlașca",
    "link": "https://ziarulteleormanul.ro/restrictii-de-circulatie-pentru-desfasurarea-procesiunii-religioase-din-draganesti-vlasca/",
    "date": "2026-11-27T16:12:39.000Z",
    "summary": "Inspectoratul de Poliție Județean Teleorman informează participanții la trafic că, în perioada 27 noiembrie &#8211; 2 decembrie a.c., între orele 07:00 – 22:00, vor fi instituite restricții de circulație, după cum urmeaz",
-   "source": "Ziarul Teleormanul",
-   "image": ""
-  },
-  {
-   "title": "Firmele noi din Teleorman în octombrie: mai puține decât în septembrie",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnRVQUpnNUZibTU0ZFFqNFJmU2UxVldlZHZERF9PdGFESDBNQ21xS3Zuc3plWEQydWxnT0kxcDhPOUhLSTAyajhqTV9yOC0xRXdTQmtTRm1Oem1iOGRMNFl6Rk5oYjlfVGgtTE9PM05mcElXWEFXNEhNbFFSb25aTWJRdVM2NnFIOE5xWUdnZGkwYVllQUJlSzJ4Y212QXc?oc=5",
-   "date": "2026-11-27T15:43:37.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPNnRVQUpnNUZibTU0ZFFqNFJmU2UxVldlZHZERF9PdGFESDBNQ21xS3Zuc3plWEQydWxnT0kxcDhPOUhLSTAyajhqTV9yOC0xRXdTQmtTRm1Oem1iOGRMNFl6Rk5oYjlfVGgtTE9PM05mcElXWEFXNEhNbFFSb2",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
-   "title": "ANUNȚ DE LICITAȚIE PUBLICĂ",
-   "link": "https://ziarulteleormanul.ro/anunt-de-licitatie-publica/",
-   "date": "2026-11-27T13:39:33.000Z",
-   "summary": "PRIMĂRIA COMUNEI SLOBOZIA MÂNDRA cu sediul încomuna Slobozia Mândra, județul Teleorman, strada Principală1907, cod fiscal :4652821, tel/fax:0247539046, email:primariasloboziamandratr@gmail.com, persoana de contact: Andre",
    "source": "Ziarul Teleormanul",
    "image": ""
   },
@@ -203,27 +179,11 @@
    "image": ""
   },
   {
-   "title": "26 de polițiști avansați în grad cu ocazia Zilei României",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOWJMSVRRUTZwaW9Vc3hMOFpRdlljcF9paVB0eEltYjgwd1VGdXRlVHVhTC10aWhTR3poZFk3Vkg4VmJNWGxjVng0dFdmQlNyLTNYbDBhY1d4a2FnTG81UFZhc2EzZFNuaUItbFRHM1lFeWV4d25ZN1llRVlHZUV3M1FoQmJZVk9iRnZWR2VObw?oc=5",
-   "date": "2026-11-27T10:49:36.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOOWJMSVRRUTZwaW9Vc3hMOFpRdlljcF9paVB0eEltYjgwd1VGdXRlVHVhTC10aWhTR3poZFk3Vkg4VmJNWGxjVng0dFdmQlNyLTNYbDBhY1d4a2FnTG81UFZhc2EzZFNuaUItbFRHM1lFeWV4d25ZN1llRVlHZU",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
    "title": "Registrul agricol în Teleorman: ce declari la primărie",
    "link": "https://teleormannews.ro/administratie/registrul-agricol-in-teleorman-ce-declari-la-primarie/",
    "date": "2026-11-27T05:38:24.000Z",
    "summary": "În registrul agricol din Teleorman, primăria fiecărei localități ține evidența gospodăriilor, a terenurilor, a animalelor și a altor date prevăzute de reguli. Declarația se face de către capul gospodăriei sau altă persoa",
    "source": "Teleorman News",
-   "image": ""
-  },
-  {
-   "title": "Un bărbat din Teleorman eliberat condiționat s-a întors în arest după mai puțin de două săptămâni",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd1FndmsyUEMycjMteGZtSUU2V3BDQjRCejVqdEtLemdTbmswWnUwbUZGWUVVTHI2S3dQUXkwSGFqMl9EWm9ENHVpaWVQT1JuOFpsczJra1I2SHJxQzl2a2lrU0cyOHJQclo3RVlWdmJDLUJKNW5ELXN0enZhdWRndDVHUzcxbWc5c3hjLUltYllORXNiOWpXNWVvT2FoZ0syWEVhQWdDQUU2TDd5bGlJUUc3Y25Nd3BYWG5vLUI0b1NsS2hm?oc=5",
-   "date": "2026-11-26T20:05:20.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNd1FndmsyUEMycjMteGZtSUU2V3BDQjRCejVqdEtLemdTbmswWnUwbUZGWUVVTHI2S3dQUXkwSGFqMl9EWm9ENHVpaWVQT1JuOFpsczJra1I2SHJxQzl2a2lrU0cyOHJQclo3RVlWdmJDLUJKNW5ELXN0enZhdW",
-   "source": "Ziarul Liber in Teleorman",
    "image": ""
   },
   {
@@ -315,22 +275,6 @@
    "image": "https://s.w.org/images/core/emoji/15.0.3/72x72/1f4c5.png"
   },
   {
-   "title": "Lansare de carte: „În calea destinului…”, autor Doina Cherecheș",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2tZdVluVTNDYTEwOV9xdy1ldFBOTWwwMEVKaEp5dlZ2bGpBZ20xclphdmRRdUY4N3RjVjM0N2o0WE05RXN5WDhmNlNYVDJBbEdaWi1qRlZ5YkVDd2FfSlE0Y0FJUEFjX2Z1NFhtRDZtZVRoQzdvM3oxNFA3YmlOcnJnSGpJRmtkYW9ka2pXNXI?oc=5",
-   "date": "2026-11-24T16:43:01.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2tZdVluVTNDYTEwOV9xdy1ldFBOTWwwMEVKaEp5dlZ2bGpBZ20xclphdmRRdUY4N3RjVjM0N2o0WE05RXN5WDhmNlNYVDJBbEdaWi1qRlZ5YkVDd2FfSlE0Y0FJUEFjX2Z1NFhtRDZtZVRoQzdvM3oxNFA3Ym",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
-   "title": "TR Administrare Imobile SRL are datorii la bugetul local",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVRVWUpiZ0lnMHJtYlhtRWR0SzRjQVhXUnJmZGtWZkxGa1lQVkc4YzdHY0MtVTM5R0I4Mm4xTmZybjNYMjNQT0RrZjN1U0VUWjdhdk92aVNUTmNVNlN1dlRDUll5bGVHSUJ0WmNneXZwNGtqUkVqc0xBMVhWNmxvSWk1TkZDb05NeWpqYmJn?oc=5",
-   "date": "2026-11-23T12:43:43.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVRVWUpiZ0lnMHJtYlhtRWR0SzRjQVhXUnJmZGtWZkxGa1lQVkc4YzdHY0MtVTM5R0I4Mm4xTmZybjNYMjNQT0RrZjN1U0VUWjdhdk92aVNUTmNVNlN1dlRDUll5bGVHSUJ0WmNneXZwNGtqUkVqc0xBMVhWNm",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
    "title": "Incendii de locuințe provocate de coșurile de fum",
    "link": "https://explozivnews24.ro/incendii-de-locuinte-provocate-de-cosurile-de-fum/",
    "date": "2026-11-23T09:03:24.000Z",
@@ -344,14 +288,6 @@
    "date": "2026-11-20T17:19:24.000Z",
    "summary": "Deputatul AUR de Teleorman Gabriel Florea, inițiatorul proiectului care ridică plafonul plăților cash la 50.000 de lei, prezintă votul din Camera Deputaților drept o victorie pentru antreprenorii români. Numai că între f",
    "source": "Total Impact",
-   "image": ""
-  },
-  {
-   "title": "Trei bărbați din Teleorman, reținuți pentru 24 de ore în urma perchezițiilor de marți",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUQzNDlMcy1EWkZJNzlHak5IWFZSNUw2eTNGZDRMZ1ZqXy1jMWhEMjlxTnZfTkdWRkhPY3ZGYlFQenhBYS1lbnQtLXZ3ckZlbWJLTE9POWlSWXZBb0RlYTBtZWNoLWZMQ3ZyMzZJNGJMSE9kZTRvRFNpZ05zSkxaV25neUQwWWo1bHREWTNQZjBRVzJadkFhdjdldEdmZmR2aTRTclVIQ0k5c3pHZVlEMnRuTGQ?oc=5",
-   "date": "2026-11-19T08:00:00.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUQzNDlMcy1EWkZJNzlHak5IWFZSNUw2eTNGZDRMZ1ZqXy1jMWhEMjlxTnZfTkdWRkhPY3ZGYlFQenhBYS1lbnQtLXZ3ckZlbWJLTE9POWlSWXZBb0RlYTBtZWNoLWZMQ3ZyMzZJNGJMSE9kZTRvRFNpZ05zSk",
-   "source": "Ziarul Teleormanul",
    "image": ""
   },
   {
@@ -387,19 +323,19 @@
    "image": ""
   },
   {
-   "title": "Exercițiu tactic la Colegiul Național Alexandru Ioan Cuza din municipiul Alexandria",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMW84WXkzZkZvazNuamJqVkhBOFc2dHQwWldIZE5welk5Tzdac0ZPRmV3WFBsRThLUGVQQkhfRjcxZmx1V2dtbFJBc1NmR0dmUDNCaDloYVJ5U21hOHdfcXNQUFBOTjhXNlo2ZjFDUDRiWmM4VF9PYnZEeUluQTdUaktmZXlUM1YtYlBFd01rTjBqZ19ZMGVDQndxZl9rbk1zdC1oZVdyNWptbm5nYW9OU3lB?oc=5",
-   "date": "2026-11-17T08:00:00.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQMW84WXkzZkZvazNuamJqVkhBOFc2dHQwWldIZE5welk5Tzdac0ZPRmV3WFBsRThLUGVQQkhfRjcxZmx1V2dtbFJBc1NmR0dmUDNCaDloYVJ5U21hOHdfcXNQUFBOTjhXNlo2ZjFDUDRiWmM4VF9PYnZEeUluQT",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
    "title": "Un microbuz de transport elevi s-a răsturnat pe DN 6 București-Alexandria",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWd0MWQyWHoyWm5LZlYtVUd0VkhFZ2hjNmxrSEFBcTh2ZGlfWkpIa0lLRmFaTkZ4dTNNcXRYMU5Jbmg4UkM0UkQ4eW9CQUpEdks1R2twWHBON25qak9iU1BOeVBaM19Ic0J0OHpuR21mcXBpVU4zNjZBVjMtNXlNRXJiMW9XY3hSQmV5WENRejg1WXNnUVYtOWxpeGplMUhkcWJmb2V3?oc=5",
    "date": "2026-11-17T08:00:00.000Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWd0MWQyWHoyWm5LZlYtVUd0VkhFZ2hjNmxrSEFBcTh2ZGlfWkpIa0lLRmFaTkZ4dTNNcXRYMU5Jbmg4UkM0UkQ4eW9CQUpEdks1R2twWHBON25qak9iU1BOeVBaM19Ic0J0OHpuR21mcXBpVU4zNjZBVjMtNX",
    "source": "Ziarul Teleormanul",
+   "image": ""
+  },
+  {
+   "title": "Exercițiu tactic la Colegiul Național Alexandru Ioan Cuza din municipiul Alexandria",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMW84WXkzZkZvazNuamJqVkhBOFc2dHQwWldIZE5welk5Tzdac0ZPRmV3WFBsRThLUGVQQkhfRjcxZmx1V2dtbFJBc1NmR0dmUDNCaDloYVJ5U21hOHdfcXNQUFBOTjhXNlo2ZjFDUDRiWmM4VF9PYnZEeUluQTdUaktmZXlUM1YtYlBFd01rTjBqZ19ZMGVDQndxZl9rbk1zdC1oZVdyNWptbm5nYW9OU3lB?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQMW84WXkzZkZvazNuamJqVkhBOFc2dHQwWldIZE5welk5Tzdac0ZPRmV3WFBsRThLUGVQQkhfRjcxZmx1V2dtbFJBc1NmR0dmUDNCaDloYVJ5U21hOHdfcXNQUFBOTjhXNlo2ZjFDUDRiWmM4VF9PYnZEeUluQT",
+   "source": "Ziarul Liber in Teleorman",
    "image": ""
   },
   {
@@ -423,14 +359,6 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWdqanlYSGlpU3pmUk9Rem43WnNjclMyNzg0YU5mQUtIdmhBeDlIVXRDb2JuX1NLODBuQ0x1cUFLbklMeGo3SGExcDRnMXBuOWwtRVBoVWJFamU1ZHhPWkRyUlVNN3VUWXR5UHZlOW5jYnJjZlV5R01oUWkxWEdjbUdHNXE3R2xrMmc3cC1VeU9iREsyN09qNndCSFJ4Z0diaDRuMWJ1bDFOVFZRNERIMklsQmc0QQ?oc=5",
    "date": "2026-11-16T08:00:00.000Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNdWdqanlYSGlpU3pmUk9Rem43WnNjclMyNzg0YU5mQUtIdmhBeDlIVXRDb2JuX1NLODBuQ0x1cUFLbklMeGo3SGExcDRnMXBuOWwtRVBoVWJFamU1ZHhPWkRyUlVNN3VUWXR5UHZlOW5jYnJjZlV5R01oUWkxWE",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
-   "title": "Cât plătesc șoferii din Alexandria pentru RCA în 2026. Asigurarea poate ajunge la 3.640 de lei pe an pentru mașinile cu motoare mari",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ1psNm50aFhkUzlpVnBQdmZoeGpEeXlFWEhnQXNSRTR6eGpCUFkzNEp0Rmg5aGotTDd5bjFLaTBTZTJqVXlyTTdQQTBUMjI5QThvSVQ2UkZGbHRhTlJhR0VfcVAzQV9oSFFiLXNuTHV6TXQxUUh2eXZmMklRb3hLRGpmLWVQLTVyUHFKZGFhSmxxZ1pCdDJwaVNYbzJRSnoyTjFMb0YtbWJIblEwNmVPdEVBNE1nM0xTNUZRcjY1emFQSC1YNVNrbkZOTlljY3FXWVNyV0hPcVdKUVYtdy01a3lweVJWYmNQSXc3OUVwZFNqQQ?oc=5",
-   "date": "2026-11-16T08:00:00.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ1psNm50aFhkUzlpVnBQdmZoeGpEeXlFWEhnQXNSRTR6eGpCUFkzNEp0Rmg5aGotTDd5bjFLaTBTZTJqVXlyTTdQQTBUMjI5QThvSVQ2UkZGbHRhTlJhR0VfcVAzQV9oSFFiLXNuTHV6TXQxUUh2eXZmMklRb3",
    "source": "Ziarul Liber in Teleorman",
    "image": ""
   },
@@ -464,14 +392,6 @@
    "date": "2026-11-13T08:58:20.000Z",
    "summary": "După mai bine de trei ani în care a fost nevoit să stea departe de partidul pe care l-a condus, fostul senator Eugen Pârvulescu ar urma să revină la conducerea PNL Teleorman, potrivit unor surse, însă într-o altă formulă",
    "source": "Total Impact",
-   "image": ""
-  },
-  {
-   "title": "ISU Teleorman / Controale de prevenire în patru localități din județ. Amenzi în valoare de 19.000 lei",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNl9vMENMMmh6d1BtQlNibVI0SmY0czFMdFA0OUhvYVVhQW5hZEZxalJPa2ZYcm1tcnU3S3ZqQjdyWXhOR3FwTmpLV1hkUzFGYUtDdVJzSnlrTDR6WmF4a1kzY1k0NnB4eEFtYzJfRkNTSW9PV3JIOWVJME5HSGZCSGhTNWVITkZPVm5EZmtrXzg2Xy1PdVo3T0lmaWNOMnYwRWxtVGtWcVMwckdSNVpGRXZPZnp4ZXdTck1JZUgyVVV1TElwcERj?oc=5",
-   "date": "2026-11-11T10:15:44.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPNl9vMENMMmh6d1BtQlNibVI0SmY0czFMdFA0OUhvYVVhQW5hZEZxalJPa2ZYcm1tcnU3S3ZqQjdyWXhOR3FwTmpLV1hkUzFGYUtDdVJzSnlrTDR6WmF4a1kzY1k0NnB4eEFtYzJfRkNTSW9PV3JIOWVJME5HSG",
-   "source": "Ziarul Teleormanul",
    "image": ""
   },
   {

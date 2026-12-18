@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T12:33:04.461Z",
- "count": 75,
+ "updated": "2026-12-18T17:52:54.523Z",
+ "count": 71,
  "articles": [
+  {
+   "title": "Criminalul din Beciu, condamnat la detenție pe viață",
+   "link": "https://explozivnews24.ro/criminalul-din-beciu-condamnat-la-detentie-pe-viata/",
+   "date": "2026-12-18T13:41:14.000Z",
+   "summary": "Gheorghe-Petrică Mitrache, bărbatul care și-a ucis soția, Mihaela-Florica Mitrache, în comuna Beciu, pe 8 noiembrie 2025, a fost condamnat de Tribunalul Teleorman la detenție pe viață. Pe lângă condamnarea penală, instan",
+   "source": "Exploziv News 24",
+   "image": ""
+  },
   {
    "title": "APIA a făcut plata sprijinului de urgență acordat fermierilor afectați de secetă",
    "link": "https://ziarulteleormanul.ro/apia-a-facut-plata-sprijinului-de-urgenta-acordat-fermierilor-afectati-de-seceta/",
@@ -307,14 +315,6 @@
    "image": ""
   },
   {
-   "title": "IPJ Teleorman / L-ați văzut? Sunați la 112!",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hZmV1XzdCOHV1SXNFdktEdzRJZGZKZ2NzWXJ6aG9EZmRDVzUxOXIxbDhXRUlscHlJWW5VQUNIbmNFWVEzeEZWZng0dlNCUzRTdVd1cUpsMW9mbmRGT0JEM1lidFdpZ1pxSE9vcEpqaGNjcEZpVlBUR0JyZTk?oc=5",
-   "date": "2026-12-11T10:55:50.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9hZmV1XzdCOHV1SXNFdktEdzRJZGZKZ2NzWXJ6aG9EZmRDVzUxOXIxbDhXRUlscHlJWW5VQUNIbmNFWVEzeEZWZng0dlNCUzRTdVd1cUpsMW9mbmRGT0JEM1lidFdpZ1pxSE9vcEpqaGNjcEZpVlBUR0JyZTk?oc",
-   "source": "Ziarul Teleormanul",
-   "image": ""
-  },
-  {
    "title": "Judecătorul Samir Bosoc de la Judecătoria Alexandria, exclus din magistratură de CSM. A amânat pronunțarea în 236 de dosare, în unele cazuri cu peste cinci ani",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdERHUHVjSFU1V0thWXV1N25SQ3Y4Nm5HZkFWVndaR2t4RWxHeGdtYWM2Rm4xdG9pMExFT3NTOW8wbU9zV3VXd1lhUEhNcDRURXJmSGlmRWlfS2VQVUpiVUhMME9kVm5DMmRMUHFsdG13OUIyNXdOM0d2NmRXR2QtaUs5dWVxdjVkalRZeTVfOTIwa2lZX2M5Wm1QczhzamVMaE1pTEtPNU13NE42OUtDQUU2aEk2NHRpSkVfdkROT0FHNHRDbGNGRVFQalpDNTE4ZEw5SmJuUmhvR19xaTFtQ1U4anJVTXlUWUVfcmFsYUxGMlBKb3pFRFdfc1BMelhZdjRHYXJTaW1LX1V2Y1NrSnoybw?oc=5",
    "date": "2026-12-10T12:31:13.000Z",
@@ -323,10 +323,10 @@
    "image": ""
   },
   {
-   "title": "Festivalul național de datini și obiceiuri de iarnă „Iată, vin colindătorii!”",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWloR1NMdVM3dkFwUGVVMkxOYWFfcUdrcHVodU1JSkpXU1JtSmZ6NzZiYnMtbDN6TzZYenRGc00wWmtrRUJ5OVhoVm9IZEQ3c2s2RktzTkpPRWVLQjNJM0N5SFQyTW00MGdiLU9UbUxMWXVXcFB6bDlVbTRyV2Q5ZUFEa2I2VEttXzZSSzlGOHA5bFh0QzM2VEQ5TFJzUFBvaGY2UQ?oc=5",
-   "date": "2026-12-10T10:37:20.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWloR1NMdVM3dkFwUGVVMkxOYWFfcUdrcHVodU1JSkpXU1JtSmZ6NzZiYnMtbDN6TzZYenRGc00wWmtrRUJ5OVhoVm9IZEQ3c2s2RktzTkpPRWVLQjNJM0N5SFQyTW00MGdiLU9UbUxMWXVXcFB6bDlVbTRyV2",
+   "title": "Pompierii teleormăneni, 41 de misiuni în sprijinul cetățenilor",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVEJEN1Z2b0ZlUFBjMUpJVkdHaE5MNURuQ3RQTlBJY3ItYWNnSWJLWlJfY2FnOXZtS0RTVF9TVDFhSVhISUpXY2M0d0xpNW9VYWxZeGRGeG8yTWNJNnc0NUJfZkhwMWVkMVB3aGYwVEduaS15UG1NVGFDczFvZW9fdXJOM2kzRnVwYm9iWF9nVXFsb2Zr?oc=5",
+   "date": "2026-12-10T09:41:03.000Z",
+   "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQVEJEN1Z2b0ZlUFBjMUpJVkdHaE5MNURuQ3RQTlBJY3ItYWNnSWJLWlJfY2FnOXZtS0RTVF9TVDFhSVhISUpXY2M0d0xpNW9VYWxZeGRGeG8yTWNJNnc0NUJfZkhwMWVkMVB3aGYwVEduaS15UG1NVGFDczFvZW",
    "source": "Ziarul Liber in Teleorman",
    "image": ""
   },
@@ -360,14 +360,6 @@
    "date": "2026-12-06T13:59:42.000Z",
    "summary": "Lansarea volumului a avut loc astăzi la Căminul Cultural, în prezența localnicilor și a celor care păstrează o legătură specială cu aceste meleaguri. Un eveniment deosebit pentru comunitatea din Viișoara, județul Teleorm",
    "source": "Exploziv News 24",
-   "image": ""
-  },
-  {
-   "title": "Accident grav în Teleorman. O femeie inconștientă după ce mașina a lovit un cap de pod",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV9YTHBZYUNWSnRIVVJXd1ZaUUVpQkFYZ2FPMElsSzBtSGZtb2lUUEZWcmxlOTJtZXhoT3FqTzh0T2U5WXljc1FKZF9OdWQtU2JaM28yN3ZzWThNS1BvTUdOZWo5MHBIYXFja3RSa3VUaEhkRGg0cHgwNHZWMTFHU1VSQ1NFMHVPTmhIOENPNUZoakZoRmRhWVRSRUY5dUIybzlvOXVWUlh0MHR4TXNRQTBPX2o?oc=5",
-   "date": "2026-12-05T19:55:01.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNNV9YTHBZYUNWSnRIVVJXd1ZaUUVpQkFYZ2FPMElsSzBtSGZtb2lUUEZWcmxlOTJtZXhoT3FqTzh0T2U5WXljc1FKZF9OdWQtU2JaM28yN3ZzWThNS1BvTUdOZWo5MHBIYXFja3RSa3VUaEhkRGg0cHgwNHZWMT",
-   "source": "Ziarul Liber in Teleorman",
    "image": ""
   },
   {
@@ -407,14 +399,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDJYdFBRVXJTMHAyR01hUEczeUhzQU15eGs4Z2k4RlNGeWJQckRnMDdhT1U4VEw0SjBuVklCc3hIQm1ORVlCSWxnWDFXVTJQOFlOWDRpZ2hnWlhZbllVaUluRHVOSE9wbHRBMVRlLU1WUjBkaVU2cFFBQmJMTkhCb2Iwblk5ZVBVZm9nbUVmRFMxMXJrT3RMaFZB?oc=5",
    "date": "2026-12-04T08:00:00.000Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDJYdFBRVXJTMHAyR01hUEczeUhzQU15eGs4Z2k4RlNGeWJQckRnMDdhT1U4VEw0SjBuVklCc3hIQm1ORVlCSWxnWDFXVTJQOFlOWDRpZ2hnWlhZbllVaUluRHVOSE9wbHRBMVRlLU1WUjBkaVU2cFFBQmJMTk",
-   "source": "Ziarul Teleormanul",
-   "image": ""
-  },
-  {
-   "title": "20 de primari din Teleorman, “deschiși” față de comasarea comunelor",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGhwSmNPNm0wZ0VYNGJBaGNHY1ZYSXU4RXNUQTJiV3ZCUTdnU1RxQjFqNkM5R0hKMHNvUlNGUFQ3N0xIWU52M0J0emhTY056eEQ0QXFtbGRqQ2hJbkpaY3ZJUXA5MS1Jd0lqR2VWc28yMlZxQ0ktZjRTZ3dPZmF3U2NhZzdHSEFUdi1WbFhKdHJRdnYyTUlvQ1NB?oc=5",
-   "date": "2026-12-04T08:00:00.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGhwSmNPNm0wZ0VYNGJBaGNHY1ZYSXU4RXNUQTJiV3ZCUTdnU1RxQjFqNkM5R0hKMHNvUlNGUFQ3N0xIWU52M0J0emhTY056eEQ0QXFtbGRqQ2hJbkpaY3ZJUXA5MS1Jd0lqR2VWc28yMlZxQ0ktZjRTZ3dPZm",
    "source": "Ziarul Teleormanul",
    "image": ""
   },
@@ -515,27 +499,11 @@
    "image": ""
   },
   {
-   "title": "De la ultima medie la admiterea la liceu în Teleorman la doctorat în chimie la Dublin. Povestea lui Petrică Dulgheru, antreprenorul care investește în șansele romilor",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNYWo2T3NnQXh2SzJHaHk3Zml4WkliZl9VekFIaHpTUlItQjhCTTVHelpMSUtqa0hybk9JVldSUk9YanN1aTA5SVFsTVhrYTcxWmdjMTc4TDNjWGhZZEM4YzJDbU5pOGlMeW8zV3dGOV9lSC0tR25vdDFQLWNSM2JkU0hWMkhJdXFSVENEY1ZRY1FDV05DdDU0UmJfdFZsSnNHTVdidk03eWdzQ19Odzh5RktzaGtuT1ZleFJYVTB5MUREVmpmVkJRYTZQLXI4UVJLZWtNWWVWOEtrOHh4WTNPMGhvbG9BR1lFZWl5Mk9nOV9fWktpSVJLNDByYzk1RXdNVTVnendXODBvU0hSZFA5LWoxN3RzbldJUHA5dHhR?oc=5",
-   "date": "2026-11-28T08:00:00.000Z",
-   "summary": "<a href=\"https://news.google.com/rss/articles/CBMingJBVV95cUxNYWo2T3NnQXh2SzJHaHk3Zml4WkliZl9VekFIaHpTUlItQjhCTTVHelpMSUtqa0hybk9JVldSUk9YanN1aTA5SVFsTVhrYTcxWmdjMTc4TDNjWGhZZEM4YzJDbU5pOGlMeW8zV3dGOV9lSC0tR25vdDFQLWNSM2",
-   "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
    "title": "Accident rutier grav în Gratia: 7 victime. A fost activat Planul Roșu de intervenție",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWpianBBRGdEQkdib29sTVE5LUt1djh4NGN0WE9HN1F2eUpFRUVjNTZYSEV4M3hDWFdSUk1wUG16Z1Y5Z2NZR29vN3UzOEthbFRNZFlPMi1Zc25SMWItNUoyN2JNdTFPUGpxVUtWc1p0NVJvOFh5b09rNGdjOWJDcnI5c2VFN29KN3EwWk9Ud2ZtRjAwQ1cwbVZyalRpOUVmTGo3Unk2Smk1MWk5QmtuQQ?oc=5",
    "date": "2026-11-28T08:00:00.000Z",
    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWpianBBRGdEQkdib29sTVE5LUt1djh4NGN0WE9HN1F2eUpFRUVjNTZYSEV4M3hDWFdSUk1wUG16Z1Y5Z2NZR29vN3UzOEthbFRNZFlPMi1Zc25SMWItNUoyN2JNdTFPUGpxVUtWc1p0NVJvOFh5b09rNGdjOW",
    "source": "Ziarul Liber in Teleorman",
-   "image": ""
-  },
-  {
-   "title": "Șefa DSP Teleorman nu cunoaște situațiile epidemiologice, cu toate că îi apare semnătura pe adrese transmise cu câteva zile înainte",
-   "link": "https://explozivnews24.ro/sefa-dsp-teleorman-nu-cunoaste-situatiile-epidemiologice-cu-toate-ca-ii-apare-semnatura-pe-adrese-transmise-cu-cateva-zile-inainte/",
-   "date": "2026-11-27T12:41:59.000Z",
-   "summary": "Credem că zicala se aplică foarte bine și în cazul nostru, deși, subiectul nu este de neglijat. Se pare că, încă mai aveam &#8222;puși&#8221; șefi care nu citesc hârtiile pe care le primesc la mapă. Dar, să o luăm cu înc",
-   "source": "Exploziv News 24",
    "image": ""
   },
   {
